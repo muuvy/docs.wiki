@@ -1,3 +1,3 @@
-# Muuvy Frontend
+# Muuvy Frontend Application
 
 ## Table of Contents
