@@ -1,0 +1,7 @@
+* [Home](https://github.com/muuvy/docs/wiki/Home)
+* [Setup](https://github.com/muuvy/docs/wiki/Setup)
+* [Usage](https://github.com/muuvy/docs/wiki/Usage)
+  * [Muuvy Frontend](https://github.com/muuvy/docs/wiki/Usage-Muuvy-Frontend)
+  * [Muuvy Backend](https://github.com/muuvy/docs/wiki/Usage-Muuvy-Backend)
+  * [Muuvy DB](https://github.com/muuvy/docs/wiki/Usage-Muuvy-DB)
+* [Roadmap](https://github.com/muuvy/docs/wiki/Roadmap)
