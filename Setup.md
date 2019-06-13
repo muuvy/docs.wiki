@@ -58,3 +58,13 @@ Visit [Create Workspace](https://slack.com/create)
 - Login at [Clockify](https://clockify.me/tracker)
 - [Create Workspace](https://clockify.me/workspaces/create)
 - Add [new Members to Team](https://clockify.me/teams)
+
+## Sketch
+- Download and install [Sketch](https://www.sketch.com) (trial is free for 30 days)
+- Download and install the [Vaadin Lumo UI Kit Sketch](https://vaadin.com/blog/vaadin-lumo-ui-kit-for-sketch) 
+- Download and open the [Sketch prototype](https://github.com/muuvy/docs/blob/master/screens/muuvy.sketch)
+
+## Marvel
+- Marvel is running under [Marcs](https://github.com/booooza) personal account (free for 1 user & 1 project). If someone would like to access the project ask [Marc](https://github.com/booooza) for the password.
+- Download and install the [Marvel Sketch Plugin](https://marvelapp.com/sketch/)
+- Login to Marvel and select Marvel -> Sync all artboards
