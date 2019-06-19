@@ -1,3 +1,3 @@
 # Muuvy Frontend Application
 
-## Table of Contents
+For more information visit [Muuvy Frontend](https://github.com/muuvy/muuvy-frontend)
